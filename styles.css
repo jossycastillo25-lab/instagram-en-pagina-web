@@ -1,0 +1,453 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #000000;
+    color: #f5f5f5;
+    overflow-x: hidden;
+}
+
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: inherit;
+}
+
+.instagram-layout {
+    display: grid;
+    grid-template-columns: 244px 1fr 380px;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.left-sidebar {
+    background-color: #000000;
+    border-right: 1px solid #262626;
+    padding: 24px 12px;
+    position: fixed;
+    width: 244px;
+    height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 10;
+}
+
+.brand-logo {
+    padding:12px 12px 12px 12px;
+}
+
+.logo-img {
+    filter: invert(1);
+    width: 50px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex-grow: 1;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    color: #f5f5f5;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 8px;
+    transition: background 0.2s ease;
+}
+
+.nav-item:hover {
+    background-color: #1a1a1a;
+}
+
+.nav-item i {
+    width: 24px;
+    height: 24px;
+}
+
+.nav-item.active {
+    font-weight: bold;
+}
+
+.nav-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sidebar-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-top: 1px solid #262626;
+    padding-top: 16px;
+}
+
+.center-content {
+    grid-column: 2;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    padding-left: 40px;
+}
+
+.main-feed-container {
+    width: 100%;
+    max-width: 470px; /* Ancho real de visualización de feed de Instagram */
+}
+
+.stories-wrapper {
+    width: 100%;
+    padding: 16px 0;
+    margin-bottom: 12px;
+    overflow-hidden: hidden;
+}
+
+.stories-container {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+}
+
+.stories-container::-webkit-scrollbar {
+    display: none; /* Oculta barra para emular app nativa */
+}
+
+.story-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 66px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.gradient-ring {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+}
+
+.gradient-ring img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #000000;
+}
+
+.story-username {
+    font-size: 12px;
+    color: #f5f5f5;
+    margin-top: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%;
+}
+
+.posts-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.post-item {
+    border-bottom: 1px solid #262626;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+}
+
+.post-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.post-author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.author-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-name {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.time-stamp {
+    font-size: 14px;
+    color: #a8a8a8;
+}
+
+.post-main-image img {
+    width: 100%;
+    border-radius: 4px;
+    border: 1px solid #262626;
+    object-fit: cover;
+}
+
+.post-footer-actions {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0 8px 0;
+}
+
+.action-group-left {
+    display: flex;
+    gap: 16px;
+}
+
+.post-footer-actions i {
+    width: 24px;
+    height: 24px;
+    color: #f5f5f5;
+}
+
+.post-description-block {
+    font-size: 14px;
+}
+
+.likes-counter {
+    font-weight: 600;
+    margin: 0 0 6px 0;
+}
+
+.caption {
+    margin: 0 0 6px 0;
+    line-height: 1.4;
+}
+
+.view-comments {
+    color: #a8a8a8;
+    font-size: 14px;
+    cursor: pointer;
+    display: block;
+    margin-top: 4px;
+}
+
+.right-sidebar {
+    grid-column: 3;
+    padding: 36px 24px 0 64px;
+    box-sizing: border-box;
+}
+
+.my-profile-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.my-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-meta-text {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    margin-left: 12px;
+}
+
+.profile-uid {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.profile-realname {
+    font-size: 14px;
+    color: #a8a8a8;
+}
+
+.text-link-btn {
+    color: #0095f6;
+    font-weight: 600;
+    font-size: 12px;
+    transition: color 0.2s ease;
+}
+
+.text-link-btn:hover {
+    color: #f5f5f5;
+}
+
+.suggestions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.suggestions-header span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #a8a8a8;
+}
+
+.suggestions-header .white-text {
+    color: #f5f5f5;
+}
+
+.accounts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.account-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.row-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.row-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    margin-left: 12px;
+}
+
+.row-username {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.mutual-followers {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 2px;
+}
+
+/* AVATARES SUPERPUESTOS */
+.mini-mutual-avatars {
+    display: relative;
+    width: 22px;
+    height: 14px;
+}
+
+.mini-m-av {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    position: absolute;
+    border: 1px solid #000000;
+}
+
+.mini-m-av.overlay {
+    margin-left: 8px;
+    z-index: 2;
+}
+
+.row-sub {
+    font-size: 12px;
+    color: #a8a8a8;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 160px;
+}
+
+.meta-footer {
+    margin-top: 38px;
+}
+
+.footer-links {
+    font-size: 12px;
+    color: #737373;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.meta-copyright {
+    font-size: 12px;
+    color: #737373;
+    text-transform: uppercase;
+}
+
+.floating-messages-tab {
+    position: fixed;
+    bottom: 0;
+    right: 20px;
+    width: 288px;
+    background-color: #1c1c1c;
+    border: 1px solid #262626;
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    z-index: 100;
+}
+
+.tab-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.tab-right-avatars {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 40px;
+    height: 30px;
+}
+
+.mini-tab-av {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid #1c1c1c;
+    position: absolute;
+}
+
+.mini-tab-av.stacked {
+    margin-left: 14px;
+    z-index: 2;
+}
+
+@media (max-width: 1160px) {
+    .instagram-layout {
+        grid-template-columns: 244px 1fr;
+    }
+    .right-sidebar {
+        display: none;
+    }
+}

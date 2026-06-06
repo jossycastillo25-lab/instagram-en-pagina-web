@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Clone - Jossie Castillo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="instagram-layout">
+        
+        <aside class="left-sidebar">
+            <div class="brand-logo">
+                <img src="imagenes/logo.png" alt="Instagram" class="logo-img">
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active"><i data-lucide="home"></i> <span>Inicio</span></a>
+                <a href="#" class="nav-item"><i data-lucide="search"></i> <span>Buscar</span></a>
+                <a href="#" class="nav-item"><i data-lucide="compass"></i> <span>Explorar</span></a>
+                <a href="#" class="nav-item"><i data-lucide="clapperboard"></i> <span>Reels</span></a>
+                <a href="#" class="nav-item"><i data-lucide="message-circle"></i> <span>Mensajes</span></a>
+                <a href="#" class="nav-item"><i data-lucide="heart"></i> <span>Notificaciones</span></a>
+                <a href="#" class="nav-item"><i data-lucide="plus-square"></i> <span>Crear</span></a>
+                <a href="#" class="nav-item"><i data-lucide="layout-dashboard"></i> <span>Panel</span></a>
+                <a href="#" class="nav-item profile-link">
+                    <img src="imagenes/jo.jpg" alt="Perfil" class="nav-avatar">
+                    <span>Perfil</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-bottom">
+                <a href="#" class="nav-item"><i data-lucide="menu"></i> <span>Más</span></a>
+                <a href="#" class="nav-item"><i data-lucide="layers"></i> <span>También de Meta</span></a>
+            </div>
+        </aside>
+
+        <main class="center-content">
+            <div class="main-feed-container">
+                
+                <section class="stories-wrapper">
+                    <div class="stories-container">
+                        <div class="story-card">
+                            <div class="gradient-ring"><img src="imagenes/jo.jpg" alt="User"></div>
+                            <p class="story-username">jossycastillo25</p>
+                        </div>
+                        <div class="story-card">
+                            <div class="gradient-ring"><img src="https://picsum.photos/id/1012/150/150" alt="User"></div>
+                            <p class="story-username">Alex</p>
+                        </div>
+                        <div class="story-card">
+                            <div class="gradient-ring"><img src="https://picsum.photos/id/1027/150/150" alt="User"></div>
+                            <p class="story-username">valeria_go...</p>
+                        </div>
+                        <div class="story-card">
+                            <div class="gradient-ring"><img src="https://picsum.photos/id/338/150/150" alt="User"></div>
+                            <p class="story-username">dalumty</p>
+                        </div>
+                        <div class="story-card">
+                            <div class="gradient-ring"><img src="https://picsum.photos/id/443/150/150" alt="User"></div>
+                            <p class="story-username">nicaparadi...</p>
+                        </div>
+                        <div class="story-card">
+                            <div class="gradient-ring"><img src="https://picsum.photos/id/556/150/150" alt="User"></div>
+                            <p class="story-username">carlosger...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="posts-feed">
+                    
+                    <article class="post-item">
+                        <div class="post-top-bar">
+                            <div class="post-author">
+                                <img src="imagenes/joydereck.jpg.jpeg" alt="Author" class="author-avatar">
+                                <span class="author-name">Dereck Alexander</span>
+                                <span class="time-stamp">• 2 h</span>
+                            </div>
+                            <button class="icon-btn"><i data-lucide="more-horizontal"></i></button>
+                        </div>
+                        
+                        <div class="post-main-image">
+                            <img src="imagenes/dereck.jpg" alt="Dia de Football" onerror="this.src='https://picsum.photos/id/237/600/600'">
+                        </div>
+                        
+                        <div class="post-footer-actions">
+                            <div class="action-group-left">
+                                <button class="icon-btn"><i data-lucide="heart"></i></button>
+                                <button class="icon-btn"><i data-lucide="message-circle"></i></button>
+                                <button class="icon-btn"><i data-lucide="send"></i></button>
+                            </div>
+                            <button class="icon-btn"><i data-lucide="bookmark"></i></button>
+                        </div>
+                        
+                        <div class="post-description-block">
+                            <p class="likes-counter">A 1,248,786 personas les gusta esto</p>
+                            <p class="caption">
+                                <strong>Dereck Alexander</strong> ¡Dia de Football!⚽#WorldCup2026
+                            </p>
+                            <span class="view-comments">Ver los 1000 comentarios</span>
+                        </div>
+                    </article>
+
+                    <article class="post-item">
+                        <div class="post-top-bar">
+                            <div class="post-author">
+                                <img src="imagenes/raspado.jpg" alt="IceCraft" class="author-avatar">
+                                <span class="author-name">icecraft_leon</span>
+                                <span class="time-stamp">• 4 h</span>
+                            </div>
+                            <button class="icon-btn"><i data-lucide="more-horizontal"></i></button>
+                        </div>
+                        
+                        <div class="post-main-image">
+                            <img src="imagenes/raspado.jpg" alt="IceCraft">
+                        </div>
+                        
+                        <div class="post-footer-actions">
+                            <div class="action-group-left">
+                                <button class="icon-btn"><i data-lucide="heart"></i></button>
+                                <button class="icon-btn"><i data-lucide="message-circle"></i></button>
+                                <button class="icon-btn"><i data-lucide="send"></i></button>
+                            </div>
+                            <button class="icon-btn"><i data-lucide="bookmark"></i></button>
+                        </div>
+                        
+                        <div class="post-description-block">
+                            <p class="likes-counter">A 432 personas les gusta esto</p>
+                            <p class="caption">
+                                <strong>icecraft_leon</strong> ¿Listo para un nivel extremo de frescura? 🍧 Ven por tu raspado personalizado inspirado en tus bloques favoritos. Ubicados en el centro de León. 🟩✨ #RaspadosGamificados #IceCraft
+                            </p>
+                            <span class="view-comments">Ver los 19 comentarios</span>
+                        </div>
+                    </article>
+
+                    <article class="post-item">
+                        <div class="post-top-bar">
+                            <div class="post-author">
+                                <img src="https://picsum.photos/id/1062/50/50" alt="Leerflix" class="author-avatar">
+                                <span class="author-name">leerflix_dev</span>
+                                <span class="time-stamp">• 1 d</span>
+                            </div>
+                            <button class="icon-btn"><i data-lucide="more-horizontal"></i></button>
+                        </div>
+                        
+                        <div class="post-main-image">
+                            <img src="imagenes/leerflix.jpg" alt="Leerflix Platform">
+                        </div>
+                        
+                        <div class="post-footer-actions">
+                            <div class="action-group-left">
+                                <button class="icon-btn"><i data-lucide="heart"></i></button>
+                                <button class="icon-btn"><i data-lucide="message-circle"></i></button>
+                                <button class="icon-btn"><i data-lucide="send"></i></button>
+                            </div>
+                            <button class="icon-btn"><i data-lucide="bookmark"></i></button>
+                        </div>
+                        
+                        <div class="post-description-block">
+                            <p class="likes-counter">A 95 personas les gusta esto</p>
+                            <p class="caption">
+                                <strong>leerflix_dev</strong> Avanzando con la arquitectura UX/UI para incentivar el hábito lector infantil. Catálogo interactivo con Grid Dinámico y base de datos relacional completada. 📚💻 #EngineeringStudent #UNANLeon
+                            </p>
+                            <span class="view-comments">Ver los 7 comentarios</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </main>
+
+        <aside class="right-sidebar">
+            
+            <div class="my-profile-section">
+                <img src="imagenes/jo.jpg" alt="Avatar" class="my-avatar">
+                <div class="profile-meta-text">
+                    <span class="profile-uid">jossycastillo25</span>
+                    <span class="profile-realname">Jossie Castillo (Legal Tech)</span>
+                </div>
+                <button class="text-link-btn">Cambiar</button>
+            </div>
+
+            <div class="suggestions-header">
+                <span>Sugerencias para ti</span>
+                <button class="text-link-btn white-text">Ver todos</button>
+            </div>
+
+            <div class="accounts-list">
+                
+                <div class="account-row">
+                    <img src="https://picsum.photos/id/111/50/50" alt="Briss" class="row-avatar">
+                    <div class="row-info">
+                        <span class="row-username">Briss★</span>
+                        <div class="mutual-followers">
+                            <div class="mini-mutual-avatars">
+                                <img src="https://picsum.photos/id/1012/20/20" alt="" class="mini-m-av">
+                                <img src="https://picsum.photos/id/1027/20/20" alt="" class="mini-m-av overlay">
+                            </div>
+                            <span class="row-sub">nathan_spaiz y 2 más siguen</span>
+                        </div>
+                    </div>
+                    <button class="text-link-btn action-follow">Seguir</button>
+                </div>
+
+                <div class="account-row">
+                    <img src="https://picsum.photos/id/222/50/50" alt="Los_Marcianitos" class="row-avatar">
+                    <div class="row-info">
+                        <span class="row-username">Los_Marcianitos 👽</span>
+                        <div class="mutual-followers">
+                            <div class="mini-mutual-avatars">
+                                <img src="https://picsum.photos/id/1012/20/20" alt="" class="mini-m-av">
+                            </div>
+                            <span class="row-sub">nathan_spaiz sigue esta cuenta</span>
+                        </div>
+                    </div>
+                    <button class="text-link-btn action-follow">Seguir</button>
+                </div>
+
+                <div class="account-row">
+                    <img src="https://picsum.photos/id/333/50/50" alt="Michael Romero" class="row-avatar">
+                    <div class="row-info">
+                        <span class="row-username">Michael Romero</span>
+                        <div class="mutual-followers">
+                            <div class="mini-mutual-avatars">
+                                <img src="https://picsum.photos/id/556/20/20" alt="" class="mini-m-av">
+                                <img src="https://picsum.photos/id/443/20/20" alt="" class="mini-m-av overlay">
+                            </div>
+                            <span class="row-sub">el_piwi_91_ y 1 más siguen es...</span>
+                        </div>
+                    </div>
+                    <button class="text-link-btn action-follow">Seguir</button>
+                </div>
+
+                <div class="account-row">
+                    <img src="https://picsum.photos/id/444/50/50" alt="Michelle" class="row-avatar">
+                    <div class="row-info">
+                        <span class="row-username">𝔐𝔦𝔠𝔥𝔢𝔩𝔩𝔢</span>
+                        <div class="mutual-followers">
+                            <div class="mini-mutual-avatars">
+                                <img src="https://picsum.photos/id/1012/20/20" alt="" class="mini-m-av">
+                                <img src="https://picsum.photos/id/1027/20/20" alt="" class="mini-m-av overlay">
+                            </div>
+                            <span class="row-sub">nathan_spaiz y 2 más siguen</span>
+                        </div>
+                    </div>
+                    <button class="text-link-btn action-follow">Seguir</button>
+                </div>
+
+                <div class="account-row">
+                    <img src="https://picsum.photos/id/555/50/50" alt="Kevin Chavarría" class="row-avatar">
+                    <div class="row-info">
+                        <span class="row-username">Kevin Chavarría</span>
+                        <div class="mutual-followers">
+                            <div class="mini-mutual-avatars">
+                                <img src="https://picsum.photos/id/1012/20/20" alt="" class="mini-m-av">
+                                <img src="https://picsum.photos/id/1027/20/20" alt="" class="mini-m-av overlay">
+                            </div>
+                            <span class="row-sub">nathan_spaiz y 2 más siguen</span>
+                        </div>
+                    </div>
+                    <button class="text-link-btn action-follow">Seguir</button>
+                </div>
+                
+            </div>
+
+            <footer class="meta-footer">
+                <nav class="footer-links">
+                    Información · Ayuda · Prensa · API · Empleo · Privacidad · Condiciones · Ubicaciones · Idioma · Meta Verified
+                </nav>
+                <p class="meta-copyright">© 2026 INSTAGRAM FROM META</p>
+            </footer>
+        </aside>
+
+    </div>
+
+    <div class="floating-messages-tab">
+        <div class="tab-left">
+            <i data-lucide="message-circle"></i>
+            <span>Mensajes</span>
+        </div>
+        <div class="tab-right-avatars">
+            <img src="https://picsum.photos/id/111/30/30" alt="" class="mini-tab-av">
+            <img src="https://picsum.photos/id/222/30/30" alt="" class="mini-tab-av stacked">
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>>
